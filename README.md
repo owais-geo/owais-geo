@@ -10,6 +10,7 @@ My work focuses on turning field geology, open earth-observation archives, and s
 
 | Project | Domain & Stack | Key Result | Links |
 |---|---|---|---|
+| **Kashmir Himalaya Glacial Lakes GeoAI & 3D Atlas** | Deep Learning GeoAI & 3D Web-GIS · `PyTorch` (`U-Net++`, `SegFormer`), `Sentinel-2/1 SAR`, `GLO-30 DEM`, `GlabTop`, `MapLibre GL JS` | Mapped & monitored **155 glacial lakes (1992–2026)** under 5-fold watershed Spatial CV; 10-band U-Net++ hit **0.8703 IoU** (**Area R² = 0.9966**, **6/6** ice-contact lakes detected), tracked 2019–2026 growth (Katar Nag **10.05 ha**, Bramsar **+23.5%**), and integrated GlabTop bed-overdeepening physics & GHSL 2025 exposure. | [Repository](https://github.com/owais-geo/kashmir-glacial-lakes) · [Live 3D Atlas](https://owais-geo.github.io/kashmir-glacial-lakes/) |
 | **NH-44 Explainable GeoAI Landslide Susceptibility** | Spatial ML & GeoAI · `Python`, `GEE`, `XGBoost`, `PySAL`, `SHAP`, `Folium` | Mapped calibrated risk across **5,246 km²** (962 slope-constrained GSI samples); exposed **+0.0242** Random-CV leakage (`Spatial AUC 0.9255`), cut residual Moran's I by **61.7%**, halved calibration error (`ECE 0.0263`), and flagged **189,634 residents** & **68.8% of NH-44** in High/Very High risk. | [Repository](https://github.com/owais-geo/NH44-explainable-geoai-landslides) · [Live Interactive Map](https://owais-geo.github.io/NH44-explainable-GeoAi-landslides/) |
 | **Jammu Groundwater Level & Monsoon Recharge** | Physical Hydrogeology · `Python`, `Folium` | Analysed **122 CGWB stations** (777 readings, 2021–2023); mapped the 0.06–38.46 m bgl Kandi–alluvial gradient and **+1.46 m** median monsoon rise. | [Repository](https://github.com/owais-geo/jammu-groundwater-analysis) · [Live Interactive Map](https://owais-geo.github.io/jammu-groundwater-analysis/jammu_groundwater_map.html) |
 | **Chenab Valley Sentinel-1 SAR Water & Shadow Audit** | Radar Remote Sensing · `Google Earth Engine`, `Sentinel-1`, `NASA OPERA` | Quantified **85.1% mountain-shadow false-positive reduction** (207.52 km² removed via SRTM slope mask) and benchmarked against NASA OPERA DSWx-S1. | [Repository](https://github.com/owais-geo/chenab-sar-water-hazard) |
@@ -17,11 +18,11 @@ My work focuses on turning field geology, open earth-observation archives, and s
 
 ---
 
-### Technical Stack
+## Technical Stack
+- **Geospatial Data Science & Deep Learning:** Python (`PyTorch`, `segmentation_models_pytorch`, `geopandas`, `rasterio`, `xgboost`, `lightgbm`, `scikit-learn`, `PySAL`, `shap`, `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `folium`)
+- **Cloud EO, Web-GIS & GIS Tools:** Google Earth Engine (JavaScript & Python API), MapLibre GL JS, Chart.js, QGIS, ArcGIS Pro, Google Earth Pro, ESA SNAP, GPS Field Mapping
+- **Spatial Methods & Geoscience:** Watershed & Spatial Block Cross-Validation, Semantic Segmentation (`U-Net++`, `SegFormer`), Optical + SAR Multi-Sensor Fusion, GlabTop Subglacial Overdeepening Modeling, Moran's I Residual Diagnostics, Probability Calibration, SHAP Explainability, Sentinel-1 SAR Shadow Masking, DEM Terrain Analysis, BIS IS 10500:2012 WQI & Hydrogeochemistry
 
-- **Geospatial Data Science & ML:** Python (`geopandas`, `rasterio`, `xgboost`, `lightgbm`, `scikit-learn`, `PySAL`, `shap`, `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `folium`)
-- **Cloud EO & GIS Tools:** Google Earth Engine (JavaScript API), QGIS, ArcGIS Pro, Google Earth Pro, ESA SNAP, GPS Field Mapping
-- **Spatial Methods & Geoscience:** Spatial Block Cross-Validation, Moran's I Residual Diagnostics, Probability Calibration, SHAP Explainability, Sentinel-1 SAR Shadow Masking, DEM Terrain Analysis, BIS IS 10500:2012 WQI & Hydrogeochemistry
 - **Certifications:** ISRO Outreach Programme (GIS & Remote Sensing) · NASA Applied Remote Sensing Training (ARSET) Program · Esri Training (GIS Basics & ArcGIS Pro Basics)
 
 ---
