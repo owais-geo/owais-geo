@@ -29,4 +29,4 @@ My work focuses on turning field geology, open earth-observation archives, and s
 
 ### Contact
 - **Location:** Jammu & Kashmir, India
-- **GitHub:** [github.com/owais-geo](https://github.com/owais-geo)
+- **Linkedin:** www.linkedin.com/in/mohammad-owais-7338863b5
